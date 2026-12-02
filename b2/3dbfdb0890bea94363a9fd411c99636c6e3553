@@ -1,0 +1,86 @@
+pages/src/content/docs/en/cli-reference.md
+  s_ede5b5a052d855::t_21bfc8fc015105 144
+  s_ede5b5a052d855::t_98f91ecc2f6c47 123
+  s_ede5b5a052d855::t_006d67bd1889ee 143
+internal/session/persist.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 8,11,28,44,67,132,159,161-163,165-168,172-178,180-186,188-197,206-208,262,309,450,493,506-507,515-516
+  s_ede5b5a052d855::t_ae3779ae80c056 47,160,164,179,187
+internal/session/liveness.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 17,43,50-52
+internal/session/resume.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 81,83,85,112,126
+internal/session/list.go
+  s_ede5b5a052d855::t_ab7e757d34ed9c 135
+  s_ede5b5a052d855::t_bf1ebf23c193ac 137
+  s_ede5b5a052d855::t_98f91ecc2f6c47 215,221-229
+  s_ede5b5a052d855::t_ae3779ae80c056 236
+internal/viewer/analysis.go
+  s_ede5b5a052d855::t_ad29f388887250 122
+  s_ede5b5a052d855::t_98f91ecc2f6c47 22,112,117-121,123,125
+internal/session/delete.go
+  s_ede5b5a052d855::t_ab7e757d34ed9c 314-315,319,325
+  s_ede5b5a052d855::t_bf1ebf23c193ac 88,91-110,256,321
+  s_ede5b5a052d855::t_98f91ecc2f6c47 76,119,210-213,287-290,292
+internal/viewer/store.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 474-477
+  s_ede5b5a052d855::t_ab7e757d34ed9c 67,122
+  s_ede5b5a052d855::t_bf1ebf23c193ac 68-70,127
+internal/agent/agent.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 57,227
+pages/src/content/docs/en/viewer.md
+  s_ede5b5a052d855::t_006d67bd1889ee 261-262
+cmd/opencodereview/review_cmd.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 43,254
+internal/session/history.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 141
+cmd/opencodereview/analysis.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 118-122
+internal/viewer/store_test.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 468-495
+pages/src/content/docs/en/architecture.md
+  s_ede5b5a052d855::t_ab7e757d34ed9c 396,402
+  s_ede5b5a052d855::t_c280dc92530072 403
+cmd/opencodereview/shared_flags.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 12,131,133-135,227-228
+  s_ede5b5a052d855::t_110f024827eb24 132
+cmd/opencodereview/session_rm_test.go
+  s_ede5b5a052d855::t_110f024827eb24 368-383
+cmd/opencodereview/flags_test.go
+  s_ede5b5a052d855::t_ab7e757d34ed9c 54-61
+internal/session/journal_file.go
+  s_ede5b5a052d855::t_bf1ebf23c193ac 51,53-57,63-70,72-77,85-90
+  s_ede5b5a052d855::t_21bfc8fc015105 71
+  s_ede5b5a052d855::t_ae3779ae80c056 7-8,11,108-182,185-194,206-207
+  s_ede5b5a052d855::t_b2711d195a10ae 23
+  s_ede5b5a052d855::t_ab7e757d34ed9c 52,58-62
+  s_ede5b5a052d855::t_ad29f388887250 100,102,104,202
+  s_ede5b5a052d855::t_98f91ecc2f6c47 1-6,9-10,12-22,24-50,78-84,91-99,101,103,105-107,183-184,195-201,203-205,208-209
+pages/src/content/docs/en/faq.md
+  s_ede5b5a052d855::t_ab7e757d34ed9c 313-314
+cmd/opencodereview/session_cmd.go
+  s_ede5b5a052d855::t_110f024827eb24 569-570,616-617
+  s_ede5b5a052d855::t_98f91ecc2f6c47 661,720
+pages/src/content/docs/en/installation.md
+  s_ede5b5a052d855::t_ab7e757d34ed9c 246
+internal/session/journal_encoding_test.go
+  s_ede5b5a052d855::t_98f91ecc2f6c47 1-8,10-11,13-95,207-208
+  s_ede5b5a052d855::t_c1251271edd18e 12,142-179,200-206
+  s_ede5b5a052d855::t_26b26d23ddc406 9,96-141
+  s_ede5b5a052d855::t_211b9286dda5a8 180-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b23dbfdb0890bea94363a9fd411c99636c6e3553",
+  "prompts": {},
+  "sessions": {
+    "s_ede5b5a052d855": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23105-1cd5-78a3-a9e8-b28c6e5264f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wuchenchen.wcc <wuchenchen.wcc@antgroup.com>"
+    }
+  }
+}
