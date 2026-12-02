@@ -1,0 +1,23 @@
+internal/session/journal_encoding_test.go
+  s_ede5b5a052d855::t_ebc5c235bf3449 261-264
+  s_ede5b5a052d855::t_e93221419d5aa5 16,211-260,265
+  s_ede5b5a052d855::t_087d2761d43307 10
+internal/session/journal_file.go
+  s_ede5b5a052d855::t_ebc5c235bf3449 86-93,163,167-169,176,190-192,197-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9cd185b242d6ddd92becaf83c261ac1ed5d6a2d1",
+  "prompts": {},
+  "sessions": {
+    "s_ede5b5a052d855": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23105-1cd5-78a3-a9e8-b28c6e5264f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wuchenchen.wcc <wuchenchen.wcc@antgroup.com>"
+    }
+  }
+}
